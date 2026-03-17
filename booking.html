@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Boka rum - Hotell Aurora</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="hero">
+        <div class="hero-content">
+            <a href="index.html" class="home-btn">← Hem</a>
+            <h1>Boka ditt rum</h1>
+        </div>
+    </header>
+
+    <section class="booking-container">
+        <form id="bookingForm">
+            <label>Namn</label>
+            <input type="text" id="name" required>
+
+            <label>Välj rumstyp</label>
+            <select id="roomType" required>
+                <option value="">Välj en rumstyp</option>
+                <option value="Standard">Standard - 1 200 kr/natt</option>
+                <option value="Deluxe">Deluxe - 1 800 kr/natt</option>
+                <option value="Suite">Suite - 2 500 kr/natt</option>
+            </select>
+
+            <label>Datum för incheckning</label>
+            <input type="date" id="checkin" required>
+
+            <button type="submit" class="btn">Boka nu</button>
+        </form>
+
+        <div id="confirmation" class="hidden">
+            <h2>Bokningen är bekräftad</h2>
+            <p>Tack för din bokning! Vi ser fram emot att välkomna dig.</p>
+            <a href="index.html">Tillbaka till startsidan</a>
+        </div>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>
